@@ -1,0 +1,132 @@
+/* Main Container */
+.InfoBox {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0 15px 25px;
+    box-sizing: border-box;
+}
+
+/* Card Container */
+.cardContainer {
+    width: 550px;
+    max-width: 100%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    animation: cardEntry 0.8s ease;
+}
+
+/* MUI Card */
+.cardContainer .MuiCard-root {
+    width: 100% !important;
+    max-width: none !important;
+    margin: 0 auto !important;
+    box-sizing: border-box;
+    border-radius: 23px;
+    background: rgba(9, 28, 53, 0.55) !important;
+    backdrop-filter: blur(22px);
+    -webkit-backdrop-filter: blur(22px);
+    border: 1px solid rgba(255, 255, 255, 0.28);
+    color: white;
+    overflow: hidden;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+    transition: all 0.4s ease;
+}
+
+.cardContainer .MuiCard-root:hover {
+    transform: translateY(-5px);
+}
+
+/* Card Image */
+.cardContainer .MuiCardMedia-root {
+    height: 170px;
+}
+
+/* Card Content */
+.cardContainer .MuiCardContent-root {
+    padding: 22px 28px !important;
+}
+
+/* City Name */
+.cardContainer .MuiTypography-h5 {
+    font-size: 27px;
+    font-weight: 600;
+    text-align: center;
+    margin-bottom: 20px;
+    color: white;
+}
+
+/* Information Layout - 2 Columns */
+.cardContainer .MuiTypography-body2 {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    width: 100%;
+    color: white !important;
+}
+
+/* Individual Information Boxes */
+.cardContainer p {
+    width: 100%;
+    min-width: 0;
+    min-height: 47px;
+    margin: 0;
+    padding: 10px 5px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    white-space: nowrap;
+    font-size: 14px;
+    font-weight: 500;
+    background: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 12px;
+    color: rgb(0, 251, 255);
+    transition: 0.3s ease;
+}
+
+.cardContainer p:hover {
+    background: rgba(255, 255, 255, 0.22);
+    transform: translateY(-2px);
+}
+
+@keyframes cardEntry {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 480px) {
+    .cardContainer {
+        width: 100%;
+    }
+
+    .cardContainer .MuiCardContent-root {
+        padding: 18px 12px !important;
+    }
+
+    .cardContainer .MuiTypography-body2 {
+        gap: 8px;
+    }
+
+    .cardContainer p {
+        font-size: 10px;
+        padding: 10px 3px;
+    }
+
+    .cardContainer .MuiTypography-h5 {
+        font-size: 23px;
+    }
+}
+
+.lastUpdated {
+    margin-top: 13px !important;
+}

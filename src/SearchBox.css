@@ -1,0 +1,134 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+* {
+    font-family: 'Poppins', sans-serif;
+    box-sizing: border-box;
+}
+
+html, body, #root {
+    margin: 0;
+    min-height: 100%;
+}
+
+body {
+    min-height: 100vh;
+    color: white;
+    background:
+        linear-gradient(rgba(4, 15, 35, 0.72), rgba(4, 15, 35, 0.78)),
+        url("https://images.unsplash.com/photo-1534088568595-a066f410bcda?q=85&w=2000");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    overflow-x: hidden;
+}
+
+/* Heading */
+#root > div > h1 {
+    font-size: 34px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    margin: 12px 0 10px;
+    color: white;
+    text-shadow: 0 0 18px rgba(0, 200, 255, 0.5);
+    animation: headingEntry 0.8s ease;
+}
+
+@keyframes headingEntry {
+    from {
+        opacity: 0;
+        transform: translateY(-15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Search Box */
+.SearchBox {
+    width: 500px;
+    max-width: 90%;
+    margin: 12px auto 15px;
+    padding: 17px 22px;
+    border-radius: 20px;
+    background: rgba(12, 30, 55, 0.4);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    transition: 0.3s ease;
+}
+
+.SearchBox:hover {
+    border-color: rgba(103, 218, 255, 0.6);
+}
+
+/* Input */
+.SearchBox .MuiTextField-root {
+    width: 100%;
+}
+
+.SearchBox .MuiOutlinedInput-root {
+    color: white;
+    border-radius: 11px;
+    background: rgba(255, 255, 255, 0.08);
+    font-size: 14px;
+}
+
+.SearchBox .MuiOutlinedInput-input {
+    padding: 11px 13px;
+}
+
+.SearchBox .MuiInputLabel-root {
+    color: rgba(255, 255, 255, 0.75);
+    font-size: 14px;
+}
+
+.SearchBox .MuiOutlinedInput-notchedOutline {
+    border-color: rgba(255, 255, 255, 0.3);
+}
+
+.SearchBox .MuiOutlinedInput-root.Mui-focused
+.MuiOutlinedInput-notchedOutline {
+    border-color: #66d9ff;
+}
+
+/* Button */
+.SearchBox .MuiButton-root {
+    width: 100%;
+    min-height: 37px;
+    padding: 7px;
+    border-radius: 10px;
+    background: linear-gradient(120deg, #007cf0, #00dfd8);
+    color: white;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    transition: 0.3s ease;
+}
+
+.SearchBox .MuiButton-root:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 18px rgba(0, 200, 255, 0.4);
+}
+
+/* Error */
+
+.SearchBox h3 {
+    color: #ffaaaa;
+    font-size: 12px;
+    margin: 10px 0 0;
+}
+
+/* Responsive */
+@media(max-width: 480px) {
+    #root > div > h1 {
+        font-size: 28px;
+    }
+
+    .SearchBox {
+        padding: 15px;
+    }
+}
